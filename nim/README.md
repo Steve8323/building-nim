@@ -2,7 +2,7 @@
 
 Steven Hou · December 18, 2026 · Computer-assisted proof
 
-On an odd number of stacks L ≥ 5, First wins exactly when the supply is even and at least L + 5. Two finite computations carry the proof to arbitrarily large games.
+On an odd number L ≥ 5 of empty stacks, the first player wins Building Nim exactly when the token supply T is even and at least L + 5.
 
 [Paper](paper.md) · [PDF](paper.pdf) · [Website](https://stevehou.com/work/game-theory/2026-12-18/nim) · [Code and data](source/) · [Suite index](https://github.com/Steve8323/game-theory-suite)
 
